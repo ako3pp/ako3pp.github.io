@@ -40,6 +40,9 @@
         physician in neurology at the University Hospital Zurich. Previously, I was a postdoctoral
         researcher at ETH Zürich. I received my MD from TU Dresden, where we used CRISPR/Cas9 in human iPSCs and brain organoids to study glioma.
       </p>
+      <p>
+        Always happy to discuss ideas. Feel free to <a href="#" id="mail">send me an email</a>.
+      </p>
     </section>
 
     <section>
@@ -83,5 +86,13 @@
 
     <footer>© 2026 Alexander Köpp | Built with Claude</footer>
   </main>
+  <script>
+    // Email address is assembled only on click, so it never appears in the page source for scrapers.
+    document.getElementById('mail').addEventListener('click', function (e) {
+      e.preventDefault();
+      var u = ['ak', 'oepp'].join(''), d = ['stanford', 'edu'].join('.');
+      window.location.href = 'mai' + 'lto:' + u + '\u0040' + d;
+    });
+  </script>
 </body>
 </html>
